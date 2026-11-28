@@ -6,6 +6,9 @@ __pycache__/
 # C extensions
 *.so
 
+# Enivornment
+.gitignore/
+
 # Distribution / packaging
 .Python
 build/
